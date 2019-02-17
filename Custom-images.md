@@ -12,5 +12,5 @@ How to use em:
 `WIP`
 `WIP`
 
-How to request an asset to be added:
+How to request an asset to be added:<br>
 Contact Arend or Ford on discord!
