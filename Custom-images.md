@@ -1,16 +1,16 @@
 To cut on re-downloading the images for each mission .pbo, we will pack em together (if they are widely used), ex. 2BNB logo,banner.. etc.
 
-Current Images:
+************Current Images:************
 
 `WIP`
 `WIP`
 `WIP`
 
-How to use em:
+**How to use em:**
 
 `WIP`
 `WIP`
 `WIP`
 
-How to request an asset to be added:<br>
+**How to request an asset to be added:<br>**
 Contact Arend or Ford on discord!
