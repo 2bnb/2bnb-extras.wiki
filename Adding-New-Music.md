@@ -1,0 +1,122 @@
+We now have the ability to play music from vehicles and backpacks!
+
+In issue https://github.com/Saborknight/2bnb-extras/issues/43 we implemented an entire library of select songs contributed by our members, in preparation for implementing the functionality necessary to have a music radio in our vehicles and on our backpacks. Luckily, we found a mod that already does this and simply made everything compatible with that mod. 
+
+This means, there is a specific set of things that need to be done to add more music to the library.
+
+# How to add new Music
+## 1 - Collect the music files
+Collect the music files of the songs you want in the library. The MUST be:
+
+1. in `.ogg` format (You can convert them using this website: https://convertio.co/mp3-ogg/)
+1. named correctly: `title_of_song_-_name_of_artist.ogg` (Spaces MUST be replaced with underscores `_` and special characters removed)
+1. (Optional) organised into themes by putting them in a folder with the theme name. I.e. vietnam era music goes into the `Vietnam` folder
+
+## 2a - Fill out the details (For up to 2 songs)
+For adding more than 2 songs, skip this section and go to [2b - Fill out config](#2b---fill-out-config-for-more-than-2-songs).
+
+In order for Arma 3 to understand certain things about the file, it needs to know the following things:
+
+1. Title
+1. Artist
+1. Theme
+1. Duration (in seconds)
+
+## 2b - Fill out config (For more than 2 songs)
+If you have no more than 2 songs to add, skip this section and go to [3 - Sending us the songs](#3---sending-us-the-songs).
+
+If you have more than two songs to add, you must complete the below config yourselves.
+
+Simply copy the below template and fill in the details that are in square brackets `[]` for each song:
+```c
+class bnb_e_song_[title_of_song] {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1};
+	tag = "klpq_musicRadio_v1";
+	theme = "[Theme Name]";
+	duration = [0];
+	title = "[Title of Song]";
+	artist = "[Name of Artist]";
+	klpq_ignoreTrack = 0;
+};
+class bnb_e_song_[title_of_song] {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_[title_of_song]_vol0 {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+0, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_[title_of_song]_vol1 {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_[title_of_song]_vol2 {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_[title_of_song]_loud_vol0 {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+0, 1, 500};
+	titles[] = {};
+};
+class bnb_e_song_[title_of_song]_loud_vol1 {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 500};
+	titles[] = {};
+};
+class bnb_e_song_[title_of_song]_loud_vol2 {
+	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+12, 1, 500};
+	titles[] = {};
+};
+```
+
+An example for "The House of the Rising Sun" by "The Animals":
+```c
+class bnb_e_song_the_house_of_the_rising_sun {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1};
+	tag = "klpq_musicRadio_v1";
+	theme = "vietnam";
+	duration = 259;
+	title = "The House of the Rising Sun";
+	artist = "The Animals";
+	klpq_ignoreTrack = 0;
+};
+class bnb_e_song_the_house_of_the_rising_sun {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_the_house_of_the_rising_sun_vol0 {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+0, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_the_house_of_the_rising_sun_vol1 {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_the_house_of_the_rising_sun_vol2 {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
+	titles[] = {};
+};
+class bnb_e_song_the_house_of_the_rising_sun_loud_vol0 {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+0, 1, 500};
+	titles[] = {};
+};
+class bnb_e_song_the_house_of_the_rising_sun_loud_vol1 {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 500};
+	titles[] = {};
+};
+class bnb_e_song_the_house_of_the_rising_sun_loud_vol2 {
+	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+12, 1, 500};
+	titles[] = {};
+};
+```
+
+## 3 - Sending us the songs
+Send either Ford or Arend a compressed archive of the songs and their details. You can use https://wetransfer.com/ if the file is too big to send over Discord.
+
+Make sure the archive includes: 
+
+1. The song files, in their themed folders
+1. A text file called `Song Details.txt` with the information from [2a](#2a---fill-out-the-details-for-up-to-2-songs) or [2b](#2b---fill-out-config-for-more-than-2-songs) in there
+
+# Existing themes
+- other
+- vietnam
