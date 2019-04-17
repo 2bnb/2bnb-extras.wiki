@@ -27,8 +27,9 @@ If you have no more than 2 songs to add, skip this section and go to [3 - Sendin
 
 If you have more than two songs to add, you must complete the below config yourselves.
 
-Simply copy the below template and fill in the details that are in square brackets `[]` for each song:
+Simply copy the below template and fill in the details that are in square brackets `[]` for each song, making sure "List 1" is in one list, and "List 2" in a separate list:
 ```c
+// List 1
 class bnb_e_song_[title_of_song] {
 	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1};
 	tag = "klpq_musicRadio_v1";
@@ -38,6 +39,8 @@ class bnb_e_song_[title_of_song] {
 	artist = "[Name of Artist]";
 	klpq_ignoreTrack = 0;
 };
+
+// List 2
 class bnb_e_song_[title_of_song] {
 	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
 	titles[] = {};
@@ -70,6 +73,7 @@ class bnb_e_song_[title_of_song]_loud_vol2 {
 
 An example for "The House of the Rising Sun" by "The Animals":
 ```c
+// List 1
 class bnb_e_song_the_house_of_the_rising_sun {
 	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1};
 	tag = "klpq_musicRadio_v1";
@@ -79,6 +83,8 @@ class bnb_e_song_the_house_of_the_rising_sun {
 	artist = "The Animals";
 	klpq_ignoreTrack = 0;
 };
+
+// List 2
 class bnb_e_song_the_house_of_the_rising_sun {
 	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
 	titles[] = {};
