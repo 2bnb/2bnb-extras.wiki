@@ -8,7 +8,7 @@ This means, there is a specific set of things that need to be done to add more m
 ## 1 - Collect the music files
 Collect the music files of the songs you want in the library. The MUST be:
 
-1. in `.ogg` format (You can convert them using this website: https://convertio.co/mp3-ogg/)
+1. in `.ogg` format (You can convert them using this website: https://convertio.co/mp3-ogg/, or if you have Adobe Premiere Pro or Adobe Media Encoder you can use this plugin: https://github.com/fnordware/AdobeOgg)
 1. named correctly: `title_of_song_-_name_of_artist.ogg` (Spaces MUST be replaced with underscores `_` and special characters removed)
 1. (Optional) organised into themes by putting them in a folder with the theme name. I.e. vietnam era music goes into the `Vietnam` folder
 
