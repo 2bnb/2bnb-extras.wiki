@@ -26,4 +26,14 @@ class [map name] : CAWorld {
 };
 ```
 
+Then in the `config.cpp` file, you MUST put a reference to the file you just made:
+
+```c
+class CfgWorlds {
+	class CAWorld;
+	#include "altis.hpp";
+	#include "[map name].hpp";
+};
+```
+
 (Replace all square brackets `[]` with the appropriate details)
