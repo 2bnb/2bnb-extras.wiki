@@ -10,7 +10,7 @@ The remaining two menu options/drowndowns are self explainatory, one of them is 
 ## In Eden:
 Similar to the Zeus method, the Barracks Functions appears in Eden the same way. Under "2BNB Modules" you will place down a Barracks Function module, preferably close to the arsenals. Double click it and you will have a menu Option appear with the following:
 
-![](https://drive.google.com/file/d/1jX9P__CEifoeTVxYbFKrmY1h3ill19Pl/view?usp=sharing)
+![](https://puu.sh/FHNYN/24bfe4bcf6.jpg)
 
 You will see the list of Options that the Zeus/Mission Maker can alter easily being the following:
 
