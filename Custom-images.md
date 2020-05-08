@@ -21,4 +21,4 @@ call em like :
 this setObjecttexture [0,"x\bnb_e\core\img\Norway.jpg"];
 
 ### How to request an asset to be added:
-Contact Arend or Ford on [Discord](https://discord.gg/DRaWNyf)!
+Contact Arend on [Discord](https://discord.gg/DRaWNyf)!
