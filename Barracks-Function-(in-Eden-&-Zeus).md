@@ -27,6 +27,8 @@ Filter Type is a dropdown menu consisting of five options:
 4. Independent > This makes all independent weaponry/gear available (set by main server)
 5. Mission > This makes whatever the mission maker chooses to be available through adding it manually in "Addon Options", under "2BNB Arsenal". (This is all done while in Eden Editor by the maker)
 
+
+
 Finally, sync the Barracks function to the Arsenals and they will be good to go once the map is loaded on the server. The Arsenals will not work with the module when testing it due to most Mission Makers not having the "2BNB Framework" mod that Admins will have primary use of. If in doubt, upload or ask for your PBO to be uploaded onto the server and test it there.
 
 ![](https://puu.sh/FHNVH/d193b142da.jpg)
