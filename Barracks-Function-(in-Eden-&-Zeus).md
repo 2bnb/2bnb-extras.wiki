@@ -8,4 +8,25 @@ The remaining two menu options/drowndowns are self explainatory, one of them is 
 
 
 ## In Eden:
-??
+Similar to the Zeus method, the Barracks Functions appears in Eden the same way. Under "2BNB Modules" you will place down a Barracks Function module, preferably close to the arsenals. Double click it and you will have a menu Option appear with the following:
+
+![](https://puu.sh/FHNR7/cbfe098ceb.jpg)
+
+You will see the list of Options that the Zeus/Mission Maker can alter easily being the following:
+
+- Arsenal
+- Filter Type
+- Full Heal
+- Spectator
+
+Filter Type is a dropdown menu consisting of five options:
+
+1. Standard > This is the default loadout restrictions (set by the main server)
+2. West > This makes all Western weaponry/gear available (set by main server)
+3. East > This makes all Eastern weaponry/gear available (set by main server)
+4. Independent > This makes all independent weaponry/gear available (set by main server)
+5. Mission > This makes whatever the mission maker chooses to be available through adding it manually in "Addon Options", under "2BNB Arsenal". (This is all done while in Eden Editor by the maker)
+
+Finally, sync the Barracks function to the Arsenals and they will be good to go once the map is loaded on the server. The Arsenals will not work with the module when testing it due to most Mission Makers not having the "2BNB Framework" mod that Admins will have primary use of. If in doubt, upload or ask for your PBO to be uploaded onto the server and test it there.
+
+![](https://puu.sh/FHNVH/d193b142da.jpg)
