@@ -1,6 +1,6 @@
 This page covers how to add a custom patch to the 2BNB Extras mod.
 
-Firstly you will need a tool to modify textures of Arma assets. One example of a program that does this is [TexView2](http://www.armaholic.com/page.php?id=1563)
+Firstly you will need a tool to modify textures of Arma assets. We recommend using [ArmA 3 Tools](https://store.steampowered.com/app/233800/Arma_3_Tools/) for this.
 
 Once you have a suitable program installed, use it to open a .png file that you want to make into a patch, and save it as a .paa file. 
 
