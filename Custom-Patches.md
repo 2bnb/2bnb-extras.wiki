@@ -6,6 +6,6 @@ Once you have a suitable program installed, use it to open a .png file that you 
 
 When you have the file ready, you must upload it to Github under the 2BNB repository. One way to upload it is to use GitKraken. 
 
-For the next step you'll have to clone the 2BNB Github directory.
-Upload the .paa file into the "2bnb-extras/addons/custom_patches/img/"-folder in your cloned repository. Once it's uploaded, you will have to modify the config.cpp file located in "2bnb-extras/addons/custom_patches/" to include the patch you created. 
+For the next step you'll have to clone the 2BNB Github repository.
+Upload the .paa file into the `2bnb-extras/addons/custom_patches/img/`-folder in your cloned repository. Once it's uploaded, you will have to modify the config.cpp file located in `2bnb-extras/addons/custom_patches/` to include the patch you created. 
 Once you have done this, you can commit your cloned repository and next time the mod updates your patch will be in game.
