@@ -1,0 +1,1 @@
+Screenshot mode: Adds a hotkey to remove all in-game drawn interface and watermarks to make nice screenshots. Activated by pressing a designated hotkey (can be set via controls -> configure addons -> 2bnb addons).
