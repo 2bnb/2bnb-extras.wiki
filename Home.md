@@ -23,6 +23,3 @@ This wiki is created and maintained so that all you 2BNB players, moderators and
 [Custom Images](https://github.com/2bnb/2bnb-extras/wiki/Custom-images)  
 [Adding New Music](https://github.com/2bnb/2bnb-extras/wiki/Adding-New-Music)  
 [Build Script](https://github.com/2bnb/2bnb-extras/wiki/Build-Script)  
-
-
-If you're not clear on something, let the technical team know by mentioning Arend or Ford in [Discord](https://discord.gg/DRaWNyf).
