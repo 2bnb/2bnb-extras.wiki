@@ -29,6 +29,10 @@ Arsenal Filter is a dropdown menu consisting of five options:
 
 
 
-Finally, sync the Barracks function to the Arsenals and they will be good to go once the map is loaded on the server. The Arsenals will not work with the module when testing it locally due to most Mission Makers not having the "2BNB Framework" mod that Admins will have primary use of. If in doubt, upload or ask for your PBO to be uploaded onto the server and test it there.
+Finally, sync the Barracks function to the Arsenals and they will be good to go once the map is loaded on the server. 
+
+The Arsenals will not work with the module when testing it locally due to most Mission Makers not having the "2BNB Framework" mod that Admins will have primary use of. Instead, what you will see is a hint pop up saying "No virtual item available". This can be safely ignored.
+
+If in doubt, upload or ask for your PBO to be uploaded onto the server and test it there.
 
 ![](https://puu.sh/FHNVH/d193b142da.jpg)
