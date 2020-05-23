@@ -38,6 +38,6 @@ Affects: Any AI on foot, but only if player is within 120° to the AI's front (s
 Effect: AI will wave back!  
 
 # Setting the keybinding
-The keybindings can be set in Controls -> Configure Addons -> ACE Gestures.
+The keybindings can be set in `Controls -> Configure Addons -> ACE Gestures`.
 
 ![](https://image.prntscr.com/image/4iqtbXdlTWyHsftTEPOEZQ.png)
