@@ -1,3 +1,4 @@
+Use the search bar above /\ or the links below \/
 ### In-game:
 [Admin Messaging](https://github.com/2bnb/2bnb-extras/wiki/Admin-Messaging)  
 [AI Interactions](https://github.com/2bnb/2bnb-extras/wiki/AI-Interactions)  
