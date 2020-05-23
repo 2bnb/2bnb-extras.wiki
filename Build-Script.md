@@ -1,5 +1,7 @@
 The build script allows us to pack the mod into the appropriate format, with bisign keys and any extra files, by simply typing a command.
 
+Check installation instructions [here](https://github.com/2bnb/2bnb-extras#install).
+
 ## How to use it
 ### To build the mod
 1. Double click on the file `tools\make.ps1`
