@@ -10,3 +10,10 @@
 [Supply Drop](https://github.com/2bnb/2bnb-extras/wiki/Supply-Drop)  
 [List Dead Players](https://github.com/2bnb/2bnb-extras/wiki/List-Dead-Players)  
 [Mission Whitelist](https://github.com/2bnb/2bnb-extras/wiki/Mission-Whitelist)  
+
+## Developers/Mission Scripts:
+[Renaming Map Locations](https://github.com/2bnb/2bnb-extras/wiki/Renaming-Map-Locations)
+[Custom Patches](https://github.com/2bnb/2bnb-extras/wiki/Custom-Patches)
+[Custom Images](https://github.com/2bnb/2bnb-extras/wiki/Custom-images)
+[Adding New Music](https://github.com/2bnb/2bnb-extras/wiki/Adding-New-Music)
+[Build Script](https://github.com/2bnb/2bnb-extras/wiki/Build-Script)
