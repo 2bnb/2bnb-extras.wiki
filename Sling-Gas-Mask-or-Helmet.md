@@ -16,6 +16,4 @@ We've also added the same functionality for our own Sling Gas Masks addon:
 
 ![](https://image.prntscr.com/image/5V7VV0hfSV_aZX3e3sG_9g.png)
 
-```
-Note: If your inventory is full when you swap the items, then the item that the slung mask/helmet is replacing will be placed on the floor.
-```
+> Note: If your inventory is full when you swap the items, then the item that the slung mask/helmet is replacing will be placed on the floor.
