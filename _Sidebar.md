@@ -3,6 +3,7 @@ Use the search bar above /\ or the links below \\/
 [Pass Magazine](https://github.com/2bnb/2bnb-extras/wiki/Pass-Magazine)  
 [Sling Gas Mask/Helmet](https://github.com/2bnb/2bnb-extras/wiki/Sling-Gas-Mask-or-Helmet)  
 [AI Interactions](https://github.com/2bnb/2bnb-extras/wiki/AI-Interactions)  
+[Carbombs](https://github.com/2bnb/2bnb-extras/wiki/Carbombs)
 [Admin Messaging](https://github.com/2bnb/2bnb-extras/wiki/Admin-Messaging)  
 [Screenshot Mode](https://github.com/2bnb/2bnb-extras/wiki/Screenshot-Mode)  
 
