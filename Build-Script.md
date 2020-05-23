@@ -16,6 +16,10 @@ Check installation instructions [here](https://github.com/2bnb/2bnb-extras#insta
     1. Select "2BNB Extras" in the left menu
     1. Point the "Mod content:" field to the location of the built mod (`2bnb-extras -> .build -> @2BNB Extras`)
     1. Fill in the Change Notes - these MUST be headed with the version number and then `================`, as per the screenshot below
+        1. Fill in the "Added: " items
+        1. Fill in the "Removed: " items
+        1. Fill in the "Fixed: " items
+        1. Fill in the "Changed: " items
     1. Tick "I agree with Steamworks license"
     1. Click "Update"
 1. Announce to the world that you just did something awesome! (Specifically to the #announcements channel on [Discord](https://discord.gg/DRaWNyf))
