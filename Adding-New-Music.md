@@ -116,7 +116,7 @@ class bnb_e_song_the_house_of_the_rising_sun_loud_vol2 {
 ```
 
 ## 3 - Sending us the songs
-Send either Ford or Arend a compressed archive of the songs and their details. You can use https://wetransfer.com/ if the file is too big to send over Discord.
+Send a `@Mod Developer` a compressed archive of the songs and their details. You can use https://wetransfer.com/ if the file is too big to send over Discord.
 
 Make sure the archive includes: 
 
@@ -124,5 +124,6 @@ Make sure the archive includes:
 1. A text file called `Song Details.txt` with the information from [2a](#2a---fill-out-the-details-for-up-to-2-songs) or [2b](#2b---fill-out-config-for-more-than-2-songs) in there
 
 # Existing themes
-- other
+- march
 - vietnam
+- other
