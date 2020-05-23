@@ -16,4 +16,4 @@ Lastly, along the top menu bar, go to "Settings" -> "Addon Options" -> Make sure
 
 Then click save.
 
-Now the whitelist is saved in the mission file. When it is uploaded to the server, you can use the "Mission" filter at any time in the [Barracks Function](https://github.com/2bnb/2bnb-extras/wiki/Barracks-Function-(in-Eden-&-Zeus)).
+Now the whitelist is saved in the mission file. When it is uploaded to the server, you can use the "Mission" filter at any time in the [Barracks Function](https://github.com/2bnb/2bnb-extras/wiki/Barracks-Function-(in-Eden-&-Zeus)) to load place an arsenal with your custom whitelist.
