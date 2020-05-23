@@ -1,7 +1,7 @@
 Use the search bar above /\ or the links below \\/
 ### In-game:
 [Pass Magazine](https://github.com/2bnb/2bnb-extras/wiki/Pass-Magazine)  
-[Sling Gas Mask/Helmet](https://github.com/2bnb/2bnb-extras/wiki/Sling-Mask-Helmet)  
+[Sling Gas Mask/Helmet](https://github.com/2bnb/2bnb-extras/wiki/Sling-Gas-Mask-or-Helmet)  
 [AI Interactions](https://github.com/2bnb/2bnb-extras/wiki/AI-Interactions)  
 [Admin Messaging](https://github.com/2bnb/2bnb-extras/wiki/Admin-Messaging)  
 [Screenshot Mode](https://github.com/2bnb/2bnb-extras/wiki/Screenshot-Mode)  
