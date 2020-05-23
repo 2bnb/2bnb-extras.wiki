@@ -15,4 +15,4 @@ Below is a screenshot of the interface for creating supply drops:
 ![](https://i.imgur.com/L4M9geA.png)
 
 
-More information on what each supply crate contains can be found in the [Inventory Class List](https://docs.google.com/spreadsheets/d/1lgHJ_ijz0jUKJbk6RZuekVGjOg42bSM3nGIDC6-apoc/edit?usp=sharing)
+More information on what each supply crate contains can be found in the [Inventory Class List](https://docs.google.com/spreadsheets/d/1lgHJ_ijz0jUKJbk6RZuekVGjOg42bSM3nGIDC6-apoc/edit?usp=sharing).
