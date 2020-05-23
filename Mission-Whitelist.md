@@ -1,4 +1,4 @@
-The "Mission" whitelist allows a mission maker to set a [Barracks Functions](https://github.com/2bnb/2bnb-extras/wiki/Barracks-Function-(in-Eden-&-Zeus)) item to have a custom restricted arsenal. 
+The "Mission" whitelist allows a mission maker to set a [Barracks Functions](https://github.com/2bnb/2bnb-extras/wiki/Barracks-Function-(in-Eden-&-Zeus)) item to have a custom restricted arsenal without having to edit each arsenal box individually. 
 
 This function would be used to, for instance, create a filter for a new campaign with equipment that are not part of the "Standard" arsenal filter.
 
