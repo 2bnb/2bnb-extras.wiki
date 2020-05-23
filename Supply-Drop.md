@@ -1,13 +1,18 @@
-Zeus’ have an ability to spawn supply drops whenever ground forces are out of ammo/medical equipment/explosives. There are currently 3 designated supply crates that should be spawned if it is a 2BNB mission.
+Zeus' have an ability to spawn supply drops whenever ground forces are out of ammo/medical equipment/explosives. There are currently 3 designated supply crates that should be spawned if it is a 2BNB mission:
 
-Before you begin, you have to create a new LZ near the desired location of where you wish to drop supplies. It is done via the “Create new LZ” module under “Reinforcements”.
+- Class 1 (Medical)
+- Class 2 (Small Arms Ammunition)
+- Class 3 (Specialty Ammunition)
 
-Afterwards, you are able to spawn supply drops via the “Supply Drop” module for most of the factions. There are many ways you can deliver the supply, but we mostly recommend via air and, specifically, only by planes (due to AI sometimes not releasing cargo when it arrives to the point). 
+To execute a supply drop, you need to place two things: 
 
-Vehicles that carry a supply crate will spawn on a location where you drop the Supply Drop module. If you are sending planes in - make sure you are doing that from a solid distance for immersion’s sake!
+1. The "Create New LZ" module, found under `Modules -> Reinforcements -> Create New LZ`. Place this where you want the supplies to be dropped
+2. The "Supply Drop" module, found under `Modules -> Reinforcements -> Supply Drop`. Place this where the transporting vehicle should spawn. If you are using a fixed wing aircraft, make sure you place this at a solid distance for immersion's sake!
 
-Below is a screenshot of the interface for creating supply drops.
+> Note: There are many ways you can deliver the supplies, but we mostly recommend via air and, specifically, only by fixed wing aircraft (due to AI sometimes not releasing cargo when it arrives at the point). 
+
+Below is a screenshot of the interface for creating supply drops:
 ![](https://i.imgur.com/L4M9geA.png)
 
 
-More information what each supply crate carries can be found here:https://docs.google.com/spreadsheets/d/1lgHJ_ijz0jUKJbk6RZuekVGjOg42bSM3nGIDC6-apoc/edit?usp=sharing
+More information on what each supply crate contains can be found in the [Inventory Class List](https://docs.google.com/spreadsheets/d/1lgHJ_ijz0jUKJbk6RZuekVGjOg42bSM3nGIDC6-apoc/edit?usp=sharing)
