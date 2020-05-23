@@ -4,10 +4,10 @@ In general, the AI will only listen to you if you are more of a threat than they
 
 We recommend you add a keybinding for one gesture per interaction, for quick and easy access. There are 4 interactions possible:
 
-- Stop! - To make a group of AI in front of you stop (including any inside a vehicle)
-- Go away! - To make a group of AI in front of you go away
-- Follow! - To make the AI you are pointing at follow you
-- Hi there! - To wave at the AI, and see if they wave back! If they don't, then either they don't see you or there's something suspicious going on
+- **Stop!** - To make a group of AI in front of you stop (including any inside a vehicle)
+- **Go away!** - To make a group of AI in front of you go away
+- **Follow!** - To make the AI you are pointing at follow you
+- **Hi there!** - To wave at the AI, and see if they wave back! If they don't, then either they don't see you or there's something suspicious going on
 
 ## Stop!
 Gestures: "Hold", "Freeze", "Stop"  
