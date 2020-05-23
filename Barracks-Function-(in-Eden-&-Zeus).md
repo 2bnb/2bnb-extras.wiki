@@ -2,30 +2,30 @@
 In the Zeus interface, under the "2BNB Modules", add the module "Add Barracks Functions" to an entity (usually an ammobox or a vehicle).
 
 Once you add the module, you will decide what functions the arsenal should have.
-The first dropdown menu lets you choose between a handful of predefined arsenal filters. During standard operations, the "Standard" option should be used to apply the proper filter to the arsenal. There are other filters too, such as "Eastern" or "Full" (Full meaning unfiltered).
+The first dropdown menu lets you choose between a handful of predefined arsenal filters. During standard operations, the "Standard" option should be used to apply the proper filter to the arsenal. There are other filters too, such as "West", "East" or "Full" (Full meaning unfiltered).
 
-The remaining two menu options/drowndowns are self explainatory, one of them is for adding a full heal function to the entity and the other is for adding a spectator function. Both of these, players can access via ACE interaction. These are both set to Yes by default.
+The remaining two dropdowns are self explanatory, one of them is for adding a full heal function to the entity and the other is for adding a spectator function. Both of these players can access via ACE interaction. These are both set to "Yes" by default.
 
 
 ## In Eden:
-Similar to the Zeus method, the Barracks Functions appears in Eden the same way. Under "2BNB Modules" you will place down a Barracks Function module, preferably close to the arsenals. Double click it and you will have a menu Option appear with the following:
+Similar to the Zeus method, the Barracks Functions module appears in Eden the same way. Under "2BNB Modules" you will place down a Barracks Function module, preferably close to the arsenals. Double click it and you will have a menu Option appear with the following:
 
 ![](https://puu.sh/FHNYN/24bfe4bcf6.jpg)
 
 You will see the list of Options that the Zeus/Mission Maker can alter easily being the following:
 
 - Arsenal
-- Filter Type
+- Arsenal Filter
 - Full Heal
 - Spectator
 
-Filter Type is a dropdown menu consisting of five options:
+Arsenal Filter is a dropdown menu consisting of five options:
 
 1. Standard > This is the default loadout restrictions (set by the main server)
 2. West > This makes all Western weaponry/gear available (set by main server)
 3. East > This makes all Eastern weaponry/gear available (set by main server)
 4. Independent > This makes all independent weaponry/gear available (set by main server)
-5. Mission > This makes whatever the mission maker chooses to be available through adding it manually in "Addon Options", under "2BNB Arsenal". (This is all done while in Eden Editor by the maker)
+5. Mission > This makes whatever the mission maker chooses to be available in "Addon Options" -> "2BNB Arsenal" -> "Arsenal Whitelists" -> "Mission". (This is all done while in Eden Editor by the maker, [read more about it here]())
 
 
 
