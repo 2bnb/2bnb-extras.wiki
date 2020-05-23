@@ -7,10 +7,12 @@ First, we need to create the whitelist. To do this, place down an ammobox of som
 
 Once you've added what you want, click the "Export" button on the bottom. This will copy the whitelist to your clipboard.
 
-
+![](http://prntscr.com/sm7zr8)
 
 ## Save the whitelist to the mission file
 Lastly, along the top menu bar, go to "Settings" -> "Addon Options" -> Make sure you're on the "Mission" tab -> "2BNB Arsenal" -> "Arsenal Whitelists" -> "Mission". In "Mission", paste the whitelist using Ctrl+V. A whole bunch of text will appear.
+
+![](http://prntscr.com/sm80n2)
 
 Then click save.
 
