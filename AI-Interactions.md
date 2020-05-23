@@ -36,3 +36,8 @@ Range: N/A
 Direction: exactly where the player is pointing  
 Affects: Any AI on foot, but only if player is within 120° to the AI's front (so only if the AI can see the player)  
 Effect: AI will wave back!  
+
+# Setting the keybinding
+The keybindings can be set in Controls -> Configure Addons -> ACE Gestures.
+
+![](https://image.prntscr.com/image/4iqtbXdlTWyHsftTEPOEZQ.png)
