@@ -40,7 +40,7 @@ Effect: AI will wave back!
 # Setting the keybinding
 The keybindings can be set in `Controls -> Configure Addons -> ACE Gestures`.
 
-The keybindings below are what Arend has set up. They're a bit more intuitive than the default ACE Gesture keybindings.
+The keybindings below are what Arend has set up. They're a bit more intuitive than the default ACE Gesture keybindings, but they are only a suggestion. At the very least have the above gestures bound to something.
 
 ![](https://image.prntscr.com/image/_iLVvAjEQZGCY-wHM0qXYw.png)
 
