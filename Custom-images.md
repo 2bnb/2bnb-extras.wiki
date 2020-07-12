@@ -14,5 +14,20 @@ If adding new images, they should be stored in:
 2bnb-extras\addons\core\img
 ```
 
-### How to request an asset to be added:
-Contact a `@Mod Developer` on [Discord](https://discord.gg/DRaWNyf)!
+## How to request an asset to be added:
+Create an [issue](https://github.com/2bnb/2bnb-extras/issues/new) and upload the wanted image there.
+
+## Image requirements
+All images need to be sent in as a `.paa` or `.png` format and must follow the below resolutions (all in pixels):
+
+256
+512
+1024
+2048
+
+These can be used in any combination:
+256x512
+256x256
+512x512
+512x1024
+etc.
