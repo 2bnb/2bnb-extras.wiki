@@ -20,14 +20,17 @@ Create an [issue](https://github.com/2bnb/2bnb-extras/issues/new) and upload the
 ## Image requirements
 All images need to be sent in as a `.paa` or `.png` format and must follow the below resolutions (all in pixels):
 
-256
-512
-1024
-2048
+- 16
+- 32
+- 64
+- 256
+- 512
+- 1024
+- 2048
 
 These can be used in any combination:
-256x512
-256x256
-512x512
-512x1024
+- 256x512
+- 256x256
+- 512x512
+- 512x1024
 etc.
