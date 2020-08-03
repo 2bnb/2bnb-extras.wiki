@@ -6,7 +6,7 @@ This means, there is a specific set of things that need to be done to add more m
 
 # How to add new Music
 ## 1 - Collect the music files
-Collect the music files of the songs you want in the library. The MUST be:
+Collect the music files of the songs you want in the library. They MUST be:
 
 1. in `.ogg` format (You can convert them using this website: https://convertio.co/mp3-ogg/, or if you have Adobe Premiere Pro or Adobe Media Encoder you can use this plugin: https://github.com/fnordware/AdobeOgg)
 1. named correctly: `title_of_song_-_name_of_artist.ogg` (Spaces MUST be replaced with underscores `_` and special characters removed)
@@ -19,7 +19,7 @@ In order for Arma 3 to understand certain things about the file, it needs to kno
 
 1. Title
 1. Artist
-1. Theme
+1. Theme - This can be any random word, currently we have "vietnam", "march" and "other"
 1. Duration (in seconds)
 
 ## 2b - Fill out config (For more than 2 songs)
@@ -115,7 +115,16 @@ class bnb_e_song_the_house_of_the_rising_sun_loud_vol2 {
 };
 ```
 
-## 3 - Sending us the songs
+## 3a - Add the songs to your mission
+Add the config above to your `description.ext` file and make sure the sound files are included in the mission folder.
+
+If you want only a certain theme of music to be played in your mission, then include the below example in the mission init (can have multiple themes like in the above example):
+
+```sqf
+klpq_musicRadio_radioThemes = ["<your-random-theme>", "vietnam"];
+```
+
+## 3b - Sending us the songs
 Send a `@Mod Developer` a compressed archive of the songs and their details. You can use https://wetransfer.com/ if the file is too big to send over Discord.
 
 Make sure the archive includes: 
