@@ -4,11 +4,12 @@ This Zeus module respawns all dead players within a few seconds, and can be foun
 Since the way the module works, is by altering the respawn time of all players, once used the timer is reset to either:
 
 1. "Respawn Delay", found under `Attributes -> Multiplayer... -> Respawn -> Respawn Delay`
+> On mission start, this "Respawn Delay" setting is imported into the "Respawn Timer" if the "Respawn Timer" is not already set
 2. "Respawn Timer", found under `Addon Options -> 2BNB Zeus -> Respawn Timer (in seconds)`
 
-If the "Respawn Timer" is changed during gameplay, then that setting is used. If the setting was not changed during gameplay, then "Respawn Delay" is used.
+At the beginning of a mission, the "Respawn Delay" is imported into the "Respawn Timer" only if the "Respawn Timer is not already set. So basically, as a mission maker, you only have to edit one or the other. It'll sort itself out after that.
 
-This means that the mission maker can set the vanilla "Respawn Delay" setting, and Admins can change the respawn time using "Respawn Timer" in case it was set up incorrectly by the mission maker.
+To change the Respawn Timer on the fly, any Zeus can ACE interact whilst in Zeus, and go `Zeus -> 2BNB Tools -> Respawn Timer`. This will bring up a timer dialogue to let you change the time. Use the slider or the scroll wheel on your mouse to adjust the time.
 
 ## Changing the settings
 
