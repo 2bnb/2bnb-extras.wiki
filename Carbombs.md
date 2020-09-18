@@ -8,6 +8,6 @@ So, instead of waiting for the carbomb to explode, we can now search and diffuse
 
 Each action will show a hint on the top right to let you know what happened.
 
-![](https://image.prntscr.com/image/0-ieJge6QdewLFFgpUFP1g.png)
+![](https://image.prntscr.com/image/K-DgTDWeRxCrifdba9dxwQ.png)
 
 > Note: Once a carbomb has been diffused, you can pickup the explosive found on the vehicle to avoid any nasty terrorists from using it.
