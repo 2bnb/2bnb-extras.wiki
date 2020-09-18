@@ -11,6 +11,7 @@ This wiki is created and maintained so that all you 2BNB players, moderators and
 [Sling Gas Mask/Helmet](https://github.com/2bnb/2bnb-extras/wiki/Sling-Gas-Mask-or-Helmet)  
 [Carbombs](https://github.com/2bnb/2bnb-extras/wiki/Carbombs)  
 [Admin Messaging](https://github.com/2bnb/2bnb-extras/wiki/Admin-Messaging)  
+[Map Noise Reduction](https://github.com/2bnb/2bnb-extras/wiki/Map-Noise-Reduction)  
 
 ## Zeus/Eden:
 [Barracks Function](https://github.com/2bnb/2bnb-extras/wiki/Barracks-Function-(in-Eden-&-Zeus))  
