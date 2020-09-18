@@ -9,7 +9,7 @@ Since the way the module works, is by altering the respawn time of all players, 
 
 At the beginning of a mission, the "Respawn Delay" is imported into the "Respawn Timer" only if the "Respawn Timer is not already set. So basically, as a mission maker, you only have to edit one or the other. It'll sort itself out after that.
 
-To change the Respawn Timer on the fly, any Zeus can ACE interact whilst in Zeus, and go `Zeus -> 2BNB Tools -> Respawn Timer`. This will bring up a timer dialogue to let you change the time. Use the slider or the scroll wheel on your mouse to adjust the time.
+To change the Respawn Timer on the fly, any Zeus can ACE interact whilst in Zeus, and go `Zeus -> 2BNB Tools -> Respawn Timer`. This will bring up a timer dialogue to let you change the time. Use the slider or the scroll wheel on your mouse to adjust the time. See more [Changing Respawn Timer On-the-Fly](https://github.com/2bnb/2bnb-extras/wiki/Force-Respawn-and-Respawn-Timer#Changing-Respawn-Timer-On-the-Fly).
 
 ## Changing the settings
 
@@ -20,9 +20,7 @@ To change the Respawn Timer on the fly, any Zeus can ACE interact whilst in Zeus
 ![](https://image.prntscr.com/image/dzNN7JxtQAeVPNZq5Tpcsw.png)
 
 # Changing Respawn Timer On-the-Fly
-We now have a tool which lets you change the respawn timer whilst in-game!
-
-Simply ACE Interact whilst in Zeus and go to `Zeus Actions -> 2BNB Tools -> Respawn Timer`  
+Interaction: `Zeus Actions -> 2BNB Tools -> Respawn Timer`  
 
 <p align="center">
 <img src="https://image.prntscr.com/image/Fb6kIGp_TkeFXxSGFeYNtQ.png" alt="" />
