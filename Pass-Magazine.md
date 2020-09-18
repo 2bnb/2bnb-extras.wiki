@@ -6,6 +6,6 @@ This keybinding will take a magazine that is compatible with your primary weapon
 
 Range: 4m  
 Default: Alt+R  
-Edit the keybinding in: `Configure -> Controls -> Configure Addons -> 2BNB -> Pass Magazine` 
+Edit keybinding in: `Configure -> Controls -> Configure Addons -> 2BNB -> Pass Magazine` 
 
 ![](https://image.prntscr.com/image/Nlnrb3NVSRmxIB7xifvMLA.png)  
