@@ -14,7 +14,19 @@ To change the Respawn Timer on the fly, any Zeus can ACE interact whilst in Zeus
 ## Changing the settings
 
 1. "Respawn Delay":  
-![](https://image.prntscr.com/image/v4K6ECoWRaa8oxPNpkdeXA.png)
+<img src="https://image.prntscr.com/image/v4K6ECoWRaa8oxPNpkdeXA.png" alt="" height="600em" />
 
 2. "Respawn Timer":  
 ![](https://image.prntscr.com/image/dzNN7JxtQAeVPNZq5Tpcsw.png)
+
+# Changing Respawn Timer On-the-Fly
+We now have a tool which lets you change the respawn timer whilst in-game!
+
+Simply ACE Interact whilst in Zeus and go to `Zeus Actions -> 2BNB Tools -> Respawn Timer`  
+
+<p align="center">
+<img src="https://image.prntscr.com/image/Fb6kIGp_TkeFXxSGFeYNtQ.png" alt="" />
+<img src="https://image.prntscr.com/image/Qt-9rKxxQK2vuCjvoS--YQ.png" alt="" style="width: auto;height: 100%;" />
+</p>
+
+> The timer UI currently says "Explosive Timer", just ignore that, it's a mistake that will be fixed soonTM.
