@@ -12,7 +12,7 @@ Use the search bar above /\ or the links below \\/
 [Music Radio](https://github.com/2bnb/2bnb-extras/wiki/Music-Radio)  
 [Force Respawn & Respawn Timer](https://github.com/2bnb/2bnb-extras/wiki/Force-Respawn-and-Respawn-Timer)  
 [Supply Drop](https://github.com/2bnb/2bnb-extras/wiki/Supply-Drop)  
-[List Dead Players](https://github.com/2bnb/2bnb-extras/wiki/List-Dead-Players)  
+[List Dead Players](https://github.com/2bnb/2bnb-extras/wiki/Player-Death-Notifications-and-List-Dead-Players)  
 [Mission Whitelist](https://github.com/2bnb/2bnb-extras/wiki/Mission-Whitelist)  
 
 ### Developers/Mission Scripts:
