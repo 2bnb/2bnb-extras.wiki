@@ -5,11 +5,12 @@ This wiki is created and maintained so that all you 2BNB players, moderators and
 # Content
 ## In-game:
 [Pass Magazine](https://github.com/2bnb/2bnb-extras/wiki/Pass-Magazine)  
-[Sling Gas Mask/Helmet](https://github.com/2bnb/2bnb-extras/wiki/Sling-Gas-Mask-or-Helmet)  
+[Direct Speech Switching](https://github.com/2bnb/2bnb-extras/wiki/TFAR-Direct-Speech-Switching)  
+[Screenshot Mode](https://github.com/2bnb/2bnb-extras/wiki/Screenshot-Mode)  
 [AI Interactions](https://github.com/2bnb/2bnb-extras/wiki/AI-Interactions)  
+[Sling Gas Mask/Helmet](https://github.com/2bnb/2bnb-extras/wiki/Sling-Gas-Mask-or-Helmet)  
 [Carbombs](https://github.com/2bnb/2bnb-extras/wiki/Carbombs)  
 [Admin Messaging](https://github.com/2bnb/2bnb-extras/wiki/Admin-Messaging)  
-[Screenshot Mode](https://github.com/2bnb/2bnb-extras/wiki/Screenshot-Mode)  
 
 ## Zeus/Eden:
 [Barracks Function](https://github.com/2bnb/2bnb-extras/wiki/Barracks-Function-(in-Eden-&-Zeus))  
