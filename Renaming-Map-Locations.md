@@ -5,6 +5,8 @@ It is possible to change the names of certain locations on a map! For instance, 
 ## Find out the name of the place
 First we need to find out the name, and the classname of the place that we want to rename. If you're looking to change the name of an Altis location, for instance, then look for the `altis_map.pbo` file, under `Arma 3/Addons/altis_map.pbo` and check the config file for the `Names` class. All the location names are inside that.
 
+> Note: You'll need to convert the `.bin` file to a readable format using the "CfgConvert" tool from "Arma 3 Tools" (download from Steam).
+
 ## Add the name to the 2BNB Extras mod
 In `2bnb-extras/addons/map_locations` you'll find an `*.hpp` file with the name of the map you want to make changes on. In the file, and inside the `Name` class, you can add renames to the map locations. These must be in this format:
 
