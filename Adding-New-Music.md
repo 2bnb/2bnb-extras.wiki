@@ -124,6 +124,18 @@ If you want only a certain theme of music to be played in your mission, then inc
 klpq_musicRadio_radioThemes = ["<your-random-theme>", "vietnam"];
 ```
 
+You can also force the songs list by putting this in the mission init:
+
+```sqf
+klpq_musicRadio_radioSongs = ["<song_classname>","bnb_m_song_bad_apple"];
+```
+
+Or even just the beginning songs, and then let the mod play random songs thereafter:
+
+```sqf
+klpq_musicRadio_startRadioSongs = ["<song_classname>","bnb_m_song_bad_apple"];
+```
+
 ## 3b - Sending us the songs
 Send a `@Mod Developer` a compressed archive of the songs and their details. You can use https://wetransfer.com/ if the file is too big to send over Discord.
 
