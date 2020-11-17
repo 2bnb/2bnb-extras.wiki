@@ -30,8 +30,8 @@ If you have more than two songs to add, you must complete the below config yours
 Simply copy the below template and fill in the details that are in square brackets `[]` for each song, making sure "List 1" is in one list, and "List 2" in a separate list:
 ```c
 // List 1
-class bnb_e_song_[title_of_song] {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1};
+class bnb_m_song_[title_of_song] {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1};
 	tag = "klpq_musicRadio_v1";
 	theme = "[Theme Name]";
 	duration = [0];
@@ -41,32 +41,32 @@ class bnb_e_song_[title_of_song] {
 };
 
 // List 2
-class bnb_e_song_[title_of_song] {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
+class bnb_m_song_[title_of_song] {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_[title_of_song]_vol0 {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+0, 1, 100};
+class bnb_m_song_[title_of_song]_vol0 {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+0, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_[title_of_song]_vol1 {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1, 100};
+class bnb_m_song_[title_of_song]_vol1 {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+3, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_[title_of_song]_vol2 {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
+class bnb_m_song_[title_of_song]_vol2 {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_[title_of_song]_loud_vol0 {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+0, 1, 500};
+class bnb_m_song_[title_of_song]_loud_vol0 {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+0, 1, 500};
 	titles[] = {};
 };
-class bnb_e_song_[title_of_song]_loud_vol1 {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 500};
+class bnb_m_song_[title_of_song]_loud_vol1 {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+6, 1, 500};
 	titles[] = {};
 };
-class bnb_e_song_[title_of_song]_loud_vol2 {
-	sound[] = {"x\bnb_e\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+12, 1, 500};
+class bnb_m_song_[title_of_song]_loud_vol2 {
+	sound[] = {"x\bnb_m\songs\[theme\title_of_song_-_name_of_artist.ogg]", db+12, 1, 500};
 	titles[] = {};
 };
 ```
@@ -74,8 +74,8 @@ class bnb_e_song_[title_of_song]_loud_vol2 {
 An example for "The House of the Rising Sun" by "The Animals":
 ```c
 // List 1
-class bnb_e_song_the_house_of_the_rising_sun {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1};
+class bnb_m_song_the_house_of_the_rising_sun {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1};
 	tag = "klpq_musicRadio_v1";
 	theme = "vietnam";
 	duration = 259;
@@ -85,32 +85,32 @@ class bnb_e_song_the_house_of_the_rising_sun {
 };
 
 // List 2
-class bnb_e_song_the_house_of_the_rising_sun {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
+class bnb_m_song_the_house_of_the_rising_sun {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_the_house_of_the_rising_sun_vol0 {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+0, 1, 100};
+class bnb_m_song_the_house_of_the_rising_sun_vol0 {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+0, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_the_house_of_the_rising_sun_vol1 {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1, 100};
+class bnb_m_song_the_house_of_the_rising_sun_vol1 {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+3, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_the_house_of_the_rising_sun_vol2 {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
+class bnb_m_song_the_house_of_the_rising_sun_vol2 {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 100};
 	titles[] = {};
 };
-class bnb_e_song_the_house_of_the_rising_sun_loud_vol0 {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+0, 1, 500};
+class bnb_m_song_the_house_of_the_rising_sun_loud_vol0 {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+0, 1, 500};
 	titles[] = {};
 };
-class bnb_e_song_the_house_of_the_rising_sun_loud_vol1 {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 500};
+class bnb_m_song_the_house_of_the_rising_sun_loud_vol1 {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+6, 1, 500};
 	titles[] = {};
 };
-class bnb_e_song_the_house_of_the_rising_sun_loud_vol2 {
-	sound[] = {"x\bnb_e\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+12, 1, 500};
+class bnb_m_song_the_house_of_the_rising_sun_loud_vol2 {
+	sound[] = {"x\bnb_m\songs\vietnam\The_House_of_the_Rising_Sun_-_The_Animals.ogg", db+12, 1, 500};
 	titles[] = {};
 };
 ```
