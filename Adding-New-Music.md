@@ -136,6 +136,8 @@ Or even just the beginning songs, and then let the mod play random songs thereaf
 klpq_musicRadio_startRadioSongs = ["<song_classname>","bnb_m_song_bad_apple"];
 ```
 
+> Note: This song list will begin playing as soon as the mission has started on the server. It doesn't care about whether or not someone has turned the radio on.
+
 ## 3b - Sending us the songs
 Send a `@Mod Developer` a compressed archive of the songs and their details. You can use https://wetransfer.com/ if the file is too big to send over Discord.
 
