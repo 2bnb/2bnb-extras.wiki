@@ -21,6 +21,13 @@ Lastly, there are two checkboxes that are self explanatory. One of them is for a
     <img src="https://image.prntscr.com/image/bSmwF0vnRhOK0TA5hA2uFA.png" alt="Add Barracks Functions module" />
 </p>
 
+### Adding Individual Functions
+You can also add individual functions quickly using the context menu method. Currently Full Heal and Spectator are the only options.
+
+<p align="center">
+    <img src="https://image.prntscr.com/image/qx1p175xRfGTNA-Q7t-QBA.png" alt="Add Full Heal/Spectator functions" />
+</p>
+
 ## In Eden:
 Similar to the Zeus method, the Barracks Functions module appears in Eden the same way. Under "2BNB Modules" you will place down a Barracks Function module, preferably close to the arsenals. Double click it and you will have a menu Option appear with the following:
 
