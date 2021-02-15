@@ -7,6 +7,7 @@ This wiki is created and maintained so that all you 2BNB players, moderators and
 [Admin Messaging](https://github.com/2bnb/2bnb-extras/wiki/Admin-Messaging)  
 [AI Interactions](https://github.com/2bnb/2bnb-extras/wiki/AI-Interactions)  
 [(Removed) Carbombs](https://github.com/2bnb/2bnb-extras/wiki/Carbombs)  
+[Deploy](https://github.com/2bnb/2bnb-extras/wiki/Deploy)  
 [Direct Speech Switching](https://github.com/2bnb/2bnb-extras/wiki/TFAR-Direct-Speech-Switching)  
 [Map Noise Reduction](https://github.com/2bnb/2bnb-extras/wiki/Map-Noise-Reduction)  
 [Pass Magazine](https://github.com/2bnb/2bnb-extras/wiki/Pass-Magazine)  
