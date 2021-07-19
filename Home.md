@@ -1,6 +1,14 @@
-Welcome to the 2BNB Extras wiki!
+# 2BNB Mods
+Welcome to the 2BNB Mods wiki!
 
-This wiki is created and maintained so that all you 2BNB players, moderators and mission makers know how to use and where to find these awesome features, units, vehicles, tools and functions that we create in this mod.
+This wiki is created and maintained so that all you 2BNB players, moderators and mission makers know how to use and where to find these awesome features, units, vehicles, tools and functions that we create in our mods.
+
+2BNB Mods include:
+- [2BNB Essentials](https://github.com/2bnb/2bnb-essentials)
+- [2BNB Extras](https://github.com/2bnb/2bnb-extras)
+- [2BNB Factions](https://github.com/2bnb/2bnb-factions)
+- ~~[2BNB Music](https://github.com/2bnb/2bnb-music)~~  
+> Deprecated: Use the search bar on the right to find the 2BNB Music related wiki pages.
 
 # Content
 ## In-game:
